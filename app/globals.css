@@ -3,49 +3,28 @@
 @tailwind utilities;
 
 @layer base {
-  :root {
-    --background: 0 0% 100%;
-    --foreground: 240 10% 3.9%;
-    --card: 0 0% 100%;
-    --card-foreground: 240 10% 3.9%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 240 10% 3.9%;
-    --primary: 173 70% 38%;
-    --primary-foreground: 355.7 100% 97.3%;
-    --secondary: 240 4.8% 95.9%;
-    --secondary-foreground: 240 5.9% 10%;
-    --muted: 240 4.8% 95.9%;
-    --muted-foreground: 240 3.8% 46.1%;
-    --accent: 240 4.8% 95.9%;
-    --accent-foreground: 240 5.9% 10%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 240 5.9% 90%;
-    --input: 240 5.9% 90%;
-    --ring: 173 70% 38%;
-    --radius: 0.5rem;
-  }
-
+  :root,
   .dark {
-    --background: 240 10% 4%;
-    --foreground: 0 0% 96%;
-    --card: 240 10% 4%;
-    --card-foreground: 0 0% 96%;
-    --popover: 240 10% 4%;
-    --popover-foreground: 0 0% 96%;
-    --primary: 173 65% 50%;
-    --primary-foreground: 240 10% 4%;
-    --secondary: 240 4% 12%;
-    --secondary-foreground: 0 0% 96%;
-    --muted: 240 4% 12%;
-    --muted-foreground: 240 5% 60%;
-    --accent: 240 4% 12%;
-    --accent-foreground: 0 0% 96%;
-    --destructive: 0 62.8% 30.6%;
+    --background: 145 12% 5.5%;
+    --foreground: 135 12% 91%;
+    --card: 144 11% 8%;
+    --card-foreground: 135 12% 91%;
+    --popover: 144 11% 8%;
+    --popover-foreground: 135 12% 91%;
+    --primary: 141 34% 63%;
+    --primary-foreground: 145 14% 6%;
+    --secondary: 144 10% 11%;
+    --secondary-foreground: 135 12% 91%;
+    --muted: 144 10% 11%;
+    --muted-foreground: 138 6% 58%;
+    --accent: 142 16% 13%;
+    --accent-foreground: 138 28% 82%;
+    --destructive: 0 62.8% 40%;
     --destructive-foreground: 0 0% 98%;
-    --border: 240 4% 14%;
-    --input: 240 4% 14%;
-    --ring: 173 65% 50%;
+    --border: 144 10% 14%;
+    --input: 144 10% 14%;
+    --ring: 141 34% 63%;
+    --radius: 0.375rem;
   }
 }
 
@@ -53,10 +32,25 @@
   * {
     @apply border-border;
   }
+
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+  }
+
   body {
     @apply bg-background text-foreground antialiased;
+    font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
   }
-  html {
-    scroll-behavior: smooth;
+
+  ::selection {
+    background-color: hsl(141 34% 63% / 0.22);
+    color: hsl(138 40% 88%);
+  }
+}
+
+@layer components {
+  .editorial-link {
+    @apply text-primary underline decoration-primary/45 decoration-[1.5px] underline-offset-[6px] transition-colors duration-200 hover:text-[#b6e4c5] hover:decoration-[#a3dab5];
   }
 }

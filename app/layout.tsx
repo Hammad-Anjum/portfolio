@@ -1,11 +1,18 @@
 import type React from "react"
+import type { Metadata } from "next"
 import "@/app/globals.css"
-import { Inter, JetBrains_Mono } from "next/font/google"
-import { ThemeProvider } from "@/components/theme-provider"
+import { Inter, JetBrains_Mono, Newsreader } from "next/font/google"
 
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-sans",
+  display: "swap",
+})
+
+const newsreader = Newsreader({
+  subsets: ["latin"],
+  style: ["normal", "italic"],
+  variable: "--font-serif",
   display: "swap",
 })
 
@@ -15,11 +22,10 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 })
 
-export const metadata = {
-  title: "Hammad Anjum | AI / ML Engineer",
+export const metadata: Metadata = {
+  title: "Hammad Anjum",
   description:
-    "Personal portfolio of Hammad Anjum — AI/ML Engineer, Automation Engineer, and Data Scientist based in Sydney.",
-  generator: "v0.dev",
+    "Experiments, projects, learning in public, community events, and previous work by Hammad Anjum.",
 }
 
 export default function RootLayout({
@@ -28,11 +34,11 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body className={`${inter.variable} ${jetbrainsMono.variable} font-sans`}>
-        <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
-          {children}
-        </ThemeProvider>
+    <html lang="en" className="dark">
+      <body
+        className={`${inter.variable} ${newsreader.variable} ${jetbrainsMono.variable} min-h-dvh bg-background font-sans text-foreground`}
+      >
+        {children}
       </body>
     </html>
   )
