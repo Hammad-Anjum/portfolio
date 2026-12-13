@@ -4,8 +4,8 @@ import { PageShell } from "@/components/page-shell"
 import { certifications, learningRepos, socials } from "@/lib/portfolio-data"
 
 export const metadata: Metadata = {
-  title: "Learning — Hammad Anjum",
-  description: "Scratch notebooks, visual breakdowns, and certifications by Hammad Anjum.",
+  title: "Learning - Hammad Anjum",
+  description: "Scratch notebooks, short technical videos, and certifications by Hammad Anjum.",
 }
 
 export default function LearningPage() {
@@ -13,7 +13,7 @@ export default function LearningPage() {
     <PageShell
       active="learning"
       title="Learning & sharing"
-      subtitle="Implementing primitives from scratch, keeping public lab notebooks, and turning dense papers into short visual essays."
+      subtitle="Writing ML basics from scratch, keeping public notebooks, and making 45-second videos on papers."
     >
       <div className="space-y-14">
         <section aria-labelledby="learning-public-heading">
@@ -22,7 +22,7 @@ export default function LearningPage() {
               id="learning-public-heading"
               className="font-mono text-xs uppercase tracking-widest text-primary/90"
             >
-              Notebooks & Learning in Public
+              Notebooks & Videos
             </h2>
             <div className="flex items-center gap-3 font-mono text-xs">
               <a
@@ -48,7 +48,7 @@ export default function LearningPage() {
             {learningRepos.map((item) => {
               const primary = item.links[0]
               return (
-                <li key={item.title} className="py-6 first:pt-2 last:pb-2">
+                <li key={item.id || item.title} className="py-6 first:pt-2 last:pb-2">
                   <div className="space-y-2.5">
                     <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                       <h3 className="font-serif text-xl font-normal tracking-tight text-foreground">
@@ -107,16 +107,16 @@ export default function LearningPage() {
               id="certs-heading"
               className="font-mono text-xs uppercase tracking-widest text-primary/90"
             >
-              Certifications & Scholarships
+              Certifications
             </h2>
             <span className="font-mono text-xs text-muted-foreground/60">
-              {certifications.length} credentials
+              {certifications.length} total
             </span>
           </div>
 
           <ul className="divide-y divide-border/50">
             {certifications.map((cert) => (
-              <li key={cert.title} className="py-4 first:pt-2 last:pb-2">
+              <li key={cert.id || cert.title} className="py-4 first:pt-2 last:pb-2">
                 <a
                   href={cert.href}
                   target="_blank"

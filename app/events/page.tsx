@@ -4,8 +4,8 @@ import { PageShell } from "@/components/page-shell"
 import { communityRoles, eventHighlights } from "@/lib/portfolio-data"
 
 export const metadata: Metadata = {
-  title: "Events & Communities — Hammad Anjum",
-  description: "Community roles, game nights, and hackathons hosted and run by Hammad Anjum in Sydney.",
+  title: "Events - Hammad Anjum",
+  description: "Game nights, hackathons, and developer groups I run in Sydney.",
 }
 
 export default function EventsPage() {
@@ -13,7 +13,7 @@ export default function EventsPage() {
     <PageShell
       active="events"
       title="Events & communities"
-      subtitle="Bringing builders, researchers, and students into the same room — from game nights and hackathons to campus developer groups in Sydney."
+      subtitle="Game nights, hackathons, and student developer meetups I host or help run in Sydney."
     >
       <div className="space-y-14">
         <section aria-labelledby="events-recent-heading">
@@ -29,7 +29,7 @@ export default function EventsPage() {
 
           <ul className="divide-y divide-border/50">
             {eventHighlights.map((ev) => (
-              <li key={ev.title} className="py-6 first:pt-2 last:pb-2">
+              <li key={ev.id || ev.title} className="py-6 first:pt-2 last:pb-2">
                 <div className="space-y-2.5">
                   <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                     <h3 className="font-serif text-xl font-normal tracking-tight text-foreground">
@@ -78,14 +78,14 @@ export default function EventsPage() {
               id="communities-heading"
               className="font-mono text-xs uppercase tracking-widest text-primary/90"
             >
-              Communities & Ongoing Roles
+              Communities
             </h2>
             <span className="font-mono text-xs text-muted-foreground/60">active</span>
           </div>
 
           <ul className="divide-y divide-border/50">
             {communityRoles.map((role) => (
-              <li key={`${role.role}-${role.org}`} className="py-6 first:pt-2 last:pb-2">
+              <li key={role.id || `${role.role}-${role.org}`} className="py-6 first:pt-2 last:pb-2">
                 <div className="space-y-2">
                   <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                     <h3 className="font-serif text-xl font-normal tracking-tight text-foreground">

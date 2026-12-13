@@ -28,52 +28,61 @@ export default function Home() {
           </div>
         </div>
 
-        <p className="font-serif text-[1.65rem] font-normal leading-[1.62] tracking-[-0.01em] text-foreground/95 sm:text-[2.05rem] sm:leading-[1.58]">
-          Hi, Im Hammad :){" "}
-          <span className="text-foreground/85">
-            I am trying to be a jack of all trades{" "}
-            <em className="italic text-muted-foreground">(and a master of all?)</em>.
-          </span>{" "}
-          I do my{" "}
-          <Link href="/experiments" className="editorial-link">
-            own experiments
-          </Link>
-          ,{" "}
-          <Link href="/projects" className="editorial-link">
-            my own projects
-          </Link>
-          ,{" "}
-          <Link href="/learning" className="editorial-link">
-            learning
-          </Link>{" "}
-          and sharing on{" "}
-          <a
-            href={socials.x}
-            target="_blank"
-            rel="noreferrer"
-            className="editorial-link"
-          >
-            X
-          </a>{" "}
-          and{" "}
-          <a
-            href={socials.instagram}
-            target="_blank"
-            rel="noreferrer"
-            className="editorial-link"
-          >
-            instagram
-          </a>{" "}
-          and{" "}
-          <Link href="/events" className="editorial-link">
-            running tons of events and things
-          </Link>
-          ! my previous work is{" "}
-          <Link href="/work" className="editorial-link">
-            here
-          </Link>
-          .
-        </p>
+        <div className="space-y-5 font-serif text-[1.45rem] font-normal leading-[1.58] tracking-[-0.01em] text-foreground/95 sm:text-[1.75rem]">
+          <p>
+            Hi, Im Hammad :){" "}
+            <span className="text-foreground/85">
+              I am trying to be a jack of all trades{" "}
+              <em className="italic text-muted-foreground">(and a master of all?)</em>.
+            </span>
+          </p>
+
+          <p>
+            I do my{" "}
+            <Link href="/experiments" className="editorial-link">
+              own experiments
+            </Link>
+            ,{" "}
+            <Link href="/projects" className="editorial-link">
+              my own projects
+            </Link>
+            ,{" "}
+            <Link href="/learning" className="editorial-link">
+              learning
+            </Link>{" "}
+            and sharing on{" "}
+            <a
+              href={socials.x}
+              target="_blank"
+              rel="noreferrer"
+              className="editorial-link"
+            >
+              X
+            </a>{" "}
+            and{" "}
+            <a
+              href={socials.instagram}
+              target="_blank"
+              rel="noreferrer"
+              className="editorial-link"
+            >
+              instagram
+            </a>{" "}
+            and{" "}
+            <Link href="/events" className="editorial-link">
+              running tons of events and things
+            </Link>
+            !
+          </p>
+
+          <p>
+            my previous work is{" "}
+            <Link href="/work" className="editorial-link">
+              here
+            </Link>
+            .
+          </p>
+        </div>
       </main>
 
       <footer className="border-t border-border/60 pt-5 font-mono text-xs text-muted-foreground/75">

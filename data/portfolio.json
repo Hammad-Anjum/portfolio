@@ -1,0 +1,599 @@
+{
+  "socials": {
+    "x": "https://x.com/spider_teen1",
+    "xHandle": "@spider_teen1",
+    "instagram": "https://www.instagram.com/hammad.skills/",
+    "instagramHandle": "@hammad.skills",
+    "github": "https://github.com/Hammad-Anjum",
+    "linkedin": "https://www.linkedin.com/in/hammad6271",
+    "datacamp": "https://www.datacamp.com/portfolio/hammad9",
+    "email": "hammad.asanjum@gmail.com",
+    "location": "Sydney, Australia",
+    "resumePath": "/Hammad-Anjum-Resume.pdf"
+  },
+  "experiments": [
+    {
+      "id": "weight-space-replication",
+      "title": "Weight-Space Programming (Replication)",
+      "subtitle": "Testing if LLMs can directly read and edit neural net weights",
+      "category": "research",
+      "categoryLabel": "Research Thingy",
+      "year": "Nov 2026",
+      "description": "Independent replication of MIT CSAIL's Nov 2026 paper. Ran local MLX Qwen MATH-500 evals and wrote MinAtar game nets from scratch to check how often the edits actually hold up.",
+      "tech": ["Python", "MLX", "PyTorch", "Qwen", "MATH-500", "MinAtar"],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/Hammad-Anjum/weight-space-replication"
+        }
+      ]
+    },
+    {
+      "id": "arxiv-summarizer",
+      "title": "ArXiv Paper Summarizer",
+      "subtitle": "Llama 7B fine-tuned on ArXiv papers",
+      "category": "research",
+      "categoryLabel": "Research Thingy",
+      "year": "2025",
+      "description": "Fine-tuned Llama 7B on the ArXiv dataset to turn long research papers into short summaries, with a simple Gradio UI.",
+      "tech": ["Python", "Llama 7B", "HuggingFace", "Transformers", "Gradio"],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/Hammad-Anjum/arxiv-summarization"
+        }
+      ]
+    },
+    {
+      "id": "airline-satisfaction",
+      "title": "Airline Satisfaction Modeling",
+      "subtitle": "7+ classifiers compared with SMOTE, LIME, and SHAP",
+      "category": "research",
+      "categoryLabel": "Research Thingy",
+      "year": "2024",
+      "description": "Trained and compared 7+ models on flight survey data. Fixed class imbalance with SMOTE, explained predictions with SHAP and LIME, and hit a 94% F1 score.",
+      "tech": ["Python", "Scikit-Learn", "SHAP", "LIME", "SMOTE", "Pandas"],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/Hammad-Anjum/Airline-Satisfaction-Analysis"
+        }
+      ]
+    },
+    {
+      "id": "youtube-comments-classifier",
+      "title": "YouTube Comments ML vs. DL",
+      "subtitle": "Comparing 2 classical ML models against 2 deep nets",
+      "category": "research",
+      "categoryLabel": "Research Thingy",
+      "year": "2024",
+      "description": "Scraped YouTube channel comments and tested two Scikit-Learn models head-to-head against two TensorFlow models.",
+      "tech": ["Python", "TensorFlow", "Scikit-Learn", "NLTK", "Matplotlib"],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/Hammad-Anjum/Youtube-Comments-Classifier"
+        }
+      ]
+    },
+    {
+      "id": "clinical-trial-report-builder",
+      "title": "Clinical Trial Report Builder",
+      "subtitle": "Multi-agent report writer over trial JSON and PubMed",
+      "category": "ml-experiment",
+      "categoryLabel": "AI / ML Experiment",
+      "year": "2026",
+      "description": "Built 5+ LangGraph agents that search clinical JSON via FAISS and pull extra references from PubMed and Tavily to draft trial reports (85-90% accuracy).",
+      "tech": ["LangGraph", "FAISS", "PubMed API", "Tavily", "Streamlit", "Python"],
+      "links": []
+    },
+    {
+      "id": "ai-plant-recommender",
+      "title": "AI Garden & Plant Recommender",
+      "subtitle": "Yard photo segmentation + local soil and weather lookups",
+      "category": "ml-experiment",
+      "categoryLabel": "AI / ML Experiment",
+      "year": "2026",
+      "description": "Finds plantable beds, shade, and paths in yard photos with OpenAI Vision (~75% box precision), then checks SoilGrids and weather APIs to suggest plants.",
+      "tech": ["LangChain", "OpenAI Vision", "Computer Vision", "SoilGrids API", "Python"],
+      "links": []
+    },
+    {
+      "id": "pdf-text-rag",
+      "title": "PDF Text RAG",
+      "subtitle": "Simple Q&A over uploaded PDFs",
+      "category": "ml-experiment",
+      "categoryLabel": "AI / ML Experiment",
+      "year": "2024",
+      "description": "Chunks and embeds PDF files so you can ask questions against the text in a Streamlit app.",
+      "tech": ["Python", "LangChain", "OpenAI", "Streamlit"],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/Hammad-Anjum/PDF-Text-RAG"
+        }
+      ]
+    },
+    {
+      "id": "house-price-predictor",
+      "title": "House Price Predictor",
+      "subtitle": "Regression model served behind a Flask API",
+      "category": "ml-experiment",
+      "categoryLabel": "AI / ML Experiment",
+      "year": "2024",
+      "description": "Compared several regression models on housing features and deployed the best one with Flask.",
+      "tech": ["Python", "Scikit-Learn", "Flask"],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/Hammad-Anjum/House-Price-Prediction-Flask"
+        },
+        {
+          "label": "Live",
+          "href": "https://house-price-prediction-self.vercel.app"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "meanwhile",
+      "title": "Meanwhile",
+      "subtitle": "MacBook notch quizzes while Claude Code or Codex runs",
+      "category": "personal",
+      "categoryLabel": "Personal Project",
+      "year": "Oct 2026",
+      "description": "macOS app that drops quick quiz questions into your notch while your coding agent works. Pulls questions from diffs your agent just wrote, repo docs, or built-in decks.",
+      "tech": ["Swift", "macOS", "Claude Code Hooks", "Codex Hooks", "CLI"],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/Hammad-Anjum/meanwhile"
+        }
+      ]
+    },
+    {
+      "id": "loxa",
+      "title": "Loxa",
+      "subtitle": "Open-source local AI node for Apple Silicon",
+      "category": "personal",
+      "categoryLabel": "Personal Project",
+      "year": "2026",
+      "description": "Matches local models to your hardware, verifies downloads, keeps the runtime alive, and exposes one OpenAI-compatible endpoint for all your local apps.",
+      "tech": ["Rust", "Apple Silicon", "MLX", "llama.cpp", "OpenAI API", "Apache-2.0"],
+      "links": [
+        {
+          "label": "loxa.dev",
+          "href": "https://loxa.dev"
+        }
+      ]
+    },
+    {
+      "id": "ruralpass",
+      "title": "RuralPass",
+      "subtitle": "Fast rural hospital credentialling and clinical protocol search",
+      "category": "hackathon",
+      "categoryLabel": "Hackathon Stuff",
+      "badge": "MLAI Hack for Kindness · Dec 2026",
+      "year": "Dec 2026",
+      "description": "Cuts rural Australian doctor credentialling from weeks of paperwork to a 15-minute review, and ranks hospital protocol PDFs via node:sqlite FTS5 + Jev API with 0 npm dependencies.",
+      "tech": ["TypeScript", "node:sqlite", "FTS5 BM25", "Hybrid RAG", "Decisions API"],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/Hammad-Anjum/mlai-hackforkindness"
+        }
+      ]
+    },
+    {
+      "id": "eidos",
+      "title": "Eidos",
+      "subtitle": "Offline on-device Gemma 4 app for autistic & ADHD adults",
+      "category": "hackathon",
+      "categoryLabel": "Hackathon Stuff",
+      "badge": "Gemma 4 Good Hackathon · 2026",
+      "year": "May 2026",
+      "description": "iOS app running Gemma 4 E2B locally via MLX Swift with zero network calls. Has voice journaling, photo-to-3-step plans, grounding scripts, and energy-based task picking.",
+      "tech": ["Swift 6", "SwiftUI", "MLX Swift", "Gemma 4 E2B", "SwiftData", "EventKit"],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/Hammad-Anjum/Eidos"
+        }
+      ]
+    },
+    {
+      "id": "homeroom",
+      "title": "HomeRoom",
+      "subtitle": "Teacher-parent portal for Australian K-12 schools",
+      "category": "hackathon",
+      "categoryLabel": "Hackathon Stuff",
+      "badge": "EduX Hackathon Oceania · 2026",
+      "year": "Apr 2026",
+      "description": "Built for Cambridge x InCubed: Australian curriculum search (CurricuLLM + ChromaDB), translated parent chat, student wellbeing logs, and voice updates.",
+      "tech": ["TypeScript", "Python", "FastAPI", "ChromaDB", "CurricuLLM", "React"],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/Hammad-Anjum/EduX-Hackathon-HomeRoom"
+        }
+      ]
+    },
+    {
+      "id": "brew",
+      "title": "Brew",
+      "subtitle": "Invite-only iOS app for event follow-ups",
+      "category": "personal",
+      "categoryLabel": "Personal Project",
+      "year": "2026",
+      "badge": "Private TestFlight",
+      "description": "Turns people you meet at events into actual calendar meetings: QR scan in person, next-morning triage, invite-scoped chat, and two-way confirmation.",
+      "tech": ["Swift 6", "SwiftUI", "GRDB", "Fastify", "PostgreSQL", "Kysely", "EventKit"],
+      "links": []
+    },
+    {
+      "id": "palmier-pipeline",
+      "title": "Palmier Video Pipeline",
+      "subtitle": "Short-form video editing driven by Claude Code, Codex & MCP",
+      "category": "personal",
+      "categoryLabel": "Personal Project",
+      "year": "2026",
+      "description": "How I cut @hammad.skills reels: Python and FFmpeg transcribe takes, pick beat cuts, and render ProRes 4444 overlays while agents assemble the timeline over MCP.",
+      "tech": ["Python", "FFmpeg", "MCP", "Claude Code", "Codex", "ProRes 4444"],
+      "links": [
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/hammad.skills/"
+        }
+      ]
+    },
+    {
+      "id": "flowdesk",
+      "title": "FlowDesk",
+      "subtitle": "Task tracker and auto-Drive-filer for creative agencies",
+      "category": "personal",
+      "categoryLabel": "Personal Project",
+      "year": "Apr 2026",
+      "description": "Replaces Asana, spreadsheets, and manual Google Drive folders. Uploads auto-file under the right brand and month, backed by Postgres row-level security.",
+      "tech": ["Next.js 16", "TypeScript", "Supabase", "PostgreSQL RLS", "Google Drive API"],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/Hammad-Anjum/flowdesk"
+        }
+      ]
+    },
+    {
+      "id": "cognify-academy",
+      "title": "Cognify Academy",
+      "subtitle": "University entrance test-prep web app",
+      "category": "personal",
+      "categoryLabel": "Personal Project",
+      "year": "2025",
+      "badge": "Bachelor FYP",
+      "description": "Final-year project with LLM-generated practice tests, difficulty adjustment based on past scores, and student progress dashboards.",
+      "tech": ["Python", "LangChain", "Flask", "Next.js", "React", "PostgreSQL"],
+      "links": []
+    },
+    {
+      "id": "mealnest",
+      "title": "MealNest",
+      "subtitle": "Recipe sharing and grocery list planner",
+      "category": "personal",
+      "categoryLabel": "Personal Project",
+      "year": "2025",
+      "description": "MERN app where users post recipes, filter by ingredients or diet, and generate one shopping list from saved meals.",
+      "tech": ["React", "Node.js", "Express", "MongoDB", "REST API"],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/Hammad-Anjum/MealNest"
+        }
+      ]
+    },
+    {
+      "id": "hospital-db",
+      "title": "Hospital Scheduling Portal",
+      "subtitle": "Doctor timetable and patient booking system",
+      "category": "personal",
+      "categoryLabel": "Personal Project",
+      "year": "2023",
+      "description": "4th-semester database project on MS SQL Server and PHP for doctor signups, ratings, schedules, and open-slot patient bookings.",
+      "tech": ["PHP", "MS SQL Server", "JavaScript", "HTML/CSS"],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/Hammad-Anjum/database-proj"
+        }
+      ]
+    }
+  ],
+  "learningRepos": [
+    {
+      "id": "learning-scratch",
+      "title": "Learning From Scratch",
+      "period": "Nov 2026 - Ongoing",
+      "description": "\"Everything im learning!\" Writing core ML pieces by hand without frameworks, starting with a reverse-mode autograd engine.",
+      "topics": ["Autograd", "Backprop", "Jupyter", "Python"],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/Hammad-Anjum/Learning"
+        }
+      ]
+    },
+    {
+      "id": "short-form-breakdowns",
+      "title": "Short-Form Paper & Systems Videos",
+      "period": "2026 - Ongoing",
+      "description": "45-second videos explaining papers and ML systems: weight-space programming, inference engineering, looped transformers, Kimi, and coding agents.",
+      "topics": ["Inference Engineering", "Papers", "Coding Agents"],
+      "links": [
+        {
+          "label": "X (@spider_teen1)",
+          "href": "https://x.com/spider_teen1"
+        },
+        {
+          "label": "Instagram (@hammad.skills)",
+          "href": "https://www.instagram.com/hammad.skills/"
+        }
+      ]
+    },
+    {
+      "id": "langchain-academy",
+      "title": "LangChain Academy (LangGraph)",
+      "period": "Mar 2026",
+      "description": "Course notebooks on tool calling, state checkpoints, and a pantry-to-recipe search agent using DeepSeek-R1 and Tavily.",
+      "topics": ["LangGraph", "LangChain", "DeepSeek-R1", "Tavily"],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/Hammad-Anjum/lca-langchain"
+        }
+      ]
+    },
+    {
+      "id": "datacamp-projects",
+      "title": "DataCamp Projects & Practical Exams",
+      "period": "2023 - 2026",
+      "description": "Notebooks and timed exam builds across model deployment, SQL, stats, and classic ML.",
+      "topics": ["PyTorch", "TensorFlow", "HuggingFace", "Ollama", "SQL", "Scikit-Learn"],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/Hammad-Anjum/DataCamp-projects"
+        },
+        {
+          "label": "DataCamp",
+          "href": "https://www.datacamp.com/portfolio/hammad9"
+        }
+      ]
+    },
+    {
+      "id": "freecodecamp-ml",
+      "title": "freeCodeCamp ML with TensorFlow",
+      "period": "Feb 2024",
+      "description": "Five certification builds covering vision, text classification, regression, and Q-learning.",
+      "topics": ["TensorFlow", "PyTorch", "Neural Nets", "RL"],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/Hammad-Anjum/FreeCodeCamp-MLwithTensorflow"
+        }
+      ]
+    },
+    {
+      "id": "codsoft-ds",
+      "title": "CodSoft Internship Notebooks",
+      "period": "Nov 2023",
+      "description": "Early ML notebooks on credit-card fraud imbalance, Titanic survival, Iris classification, and car sales.",
+      "topics": ["Python", "Scikit-Learn", "Pandas", "Seaborn"],
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/Hammad-Anjum/codsoft"
+        }
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-ai-engineer",
+      "title": "AI Engineer for Data Scientists",
+      "issuer": "DataCamp",
+      "date": "Jul 2025 - Jul 2027",
+      "href": "https://www.datacamp.com/certificate/AEDS0014706321482"
+    },
+    {
+      "id": "cert-aws-scholar",
+      "title": "AWS AI/ML Scholar - Generative AI with AWS",
+      "issuer": "Udacity x AWS",
+      "date": "2025",
+      "href": "https://www.udacity.com/certificate/e/018e3e5c-4148-11f0-930d-9b64663606bf"
+    },
+    {
+      "id": "cert-pro-ds",
+      "title": "Professional Data Scientist",
+      "issuer": "DataCamp",
+      "date": "Jul 2024",
+      "href": "https://www.datacamp.com/certificate/DS0027319922812"
+    },
+    {
+      "id": "cert-powerbi",
+      "title": "Data Analyst with Power BI",
+      "issuer": "DataCamp",
+      "date": "2024",
+      "href": "https://www.datacamp.com/completed/statement-of-accomplishment/track/86ebddbd98be7c91ac20848a6f8a710ac6da9962"
+    },
+    {
+      "id": "cert-fcc-ml",
+      "title": "Machine Learning with Python",
+      "issuer": "freeCodeCamp",
+      "date": "Feb 2024",
+      "href": "https://www.freecodecamp.org/certification/fcc9901a92f-fcb8-444a-ac45-ac74c0e2b12c/machine-learning-with-python-v7"
+    },
+    {
+      "id": "cert-da-assoc",
+      "title": "Associate Data Analyst",
+      "issuer": "DataCamp",
+      "date": "Oct 2023",
+      "href": "https://www.datacamp.com/certificate/DAA0016430756652"
+    }
+  ],
+  "communityRoles": [
+    {
+      "id": "gdg-uts",
+      "role": "Event Director",
+      "org": "GDG UTS (Google Developer Groups)",
+      "period": "Nov 2026 - Present",
+      "location": "Sydney, Australia",
+      "description": "Running workshops, talks, and build nights for student developers at UTS."
+    },
+    {
+      "id": "codex-sydney",
+      "role": "Host & Volunteer",
+      "org": "Codex Community Sydney",
+      "period": "Sep 2026 - Present",
+      "location": "Sydney, Australia",
+      "description": "Hosting Sydney meetups and hack sessions around coding agents and developer tools."
+    }
+  ],
+  "eventHighlights": [
+    {
+      "id": "neurips-unplugged",
+      "title": "NeurIPS Unplugged: Board Games & New Friends",
+      "role": "Host & Organizer",
+      "date": "Sun, 6 Dec 2026",
+      "location": "Haymarket, Sydney",
+      "partners": "OpenAI (Codex) & Studio · Community Partner: Sip & Scale (@sipnscaleaus)",
+      "description": "Hosted an unofficial NeurIPS 2026 kick-off game night in Sydney with a huge pile of board games for visiting researchers and local builders.",
+      "links": [
+        {
+          "label": "Recap on X",
+          "href": "https://x.com/spider_teen1"
+        },
+        {
+          "label": "Recap on IG",
+          "href": "https://www.instagram.com/hammad.skills/"
+        }
+      ]
+    },
+    {
+      "id": "alloy-openai-hack",
+      "title": "Alloy x OpenAI Physical AI Hackathon",
+      "role": "Event Crew / Community",
+      "date": "Sat, 5 Dec 2026",
+      "location": "Stone & Chalk, Sydney CBD",
+      "partners": "Alloy Robotics x OpenAI · Cloudflare & Antioch",
+      "description": "Helped out at Australia's biggest physical AI hackathon (~150 builders, 20 teams) focused on robot learning loops and hardware reliability.",
+      "links": []
+    }
+  ],
+  "workExperience": [
+    {
+      "id": "work-rocket-studios",
+      "role": "AI Engineer",
+      "company": "Rocket Studios",
+      "mode": "Remote · Sydney, Australia",
+      "period": "Jun 2026 - Jul 2026",
+      "bullets": [
+        "Shipped 5+ AI features inside the internal platform for market research, discovery, and campaign setup.",
+        "Added Supabase Row-Level Security (RLS) policies with Lovable.",
+        "Deleted 50% of redundant code and unused functions across the repo."
+      ],
+      "stack": ["TypeScript", "Supabase", "PostgreSQL RLS", "LLMs", "Lovable"]
+    },
+    {
+      "id": "work-nexpred",
+      "role": "AI/ML Associate",
+      "company": "Nexpred Solutions",
+      "mode": "Hybrid · Lahore, Pakistan",
+      "period": "Sep 2025 - Dec 2025",
+      "bullets": [
+        "Shipped 5+ RAG systems with LangChain, FAISS, Pinecone, and ChromaDB, improving retrieval quality by 73%.",
+        "Built 2-3 vision + text apps with OpenAI APIs hitting 85-95% accuracy.",
+        "Automated internal data prep and lead-gen scripts, cutting manual work by 86%."
+      ],
+      "stack": ["Python", "LangChain", "FAISS", "Pinecone", "ChromaDB", "OpenAI", "Computer Vision", "Docker", "AWS"]
+    },
+    {
+      "id": "work-sybros",
+      "role": "RPA Developer",
+      "company": "Sybros Tech",
+      "mode": "Onsite · Lahore, Pakistan",
+      "period": "Oct 2024 - Mar 2025",
+      "bullets": [
+        "Built 10+ automation workflows that cut repetitive manual tasks by 90%.",
+        "Wrote sync scripts across HubSpot, Zoho, and Airtable.",
+        "Built Power BI and Tableau dashboards for pipeline KPIs, cutting reporting time by 70-80%."
+      ],
+      "stack": ["Python", "n8n", "UiPath", "Selenium", "Power Automate", "HubSpot", "Zoho", "Airtable", "Power BI", "Tableau"]
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-uts",
+      "degree": "Master of Artificial Intelligence",
+      "school": "University of Technology Sydney (UTS)",
+      "location": "Sydney, Australia",
+      "period": "Feb 2026 - Present"
+    },
+    {
+      "id": "edu-fast",
+      "degree": "B.S. Data Science",
+      "school": "FAST-NUCES",
+      "location": "Lahore, Pakistan",
+      "period": "2021 - 2025"
+    }
+  ],
+  "toolbox": [
+    {
+      "label": "AI & ML",
+      "items": [
+        "PyTorch",
+        "MLX",
+        "TensorFlow",
+        "HuggingFace",
+        "Transformers",
+        "LangChain",
+        "LangGraph",
+        "OpenAI",
+        "OpenCV",
+        "Scikit-Learn",
+        "FAISS / ChromaDB / Pinecone"
+      ]
+    },
+    {
+      "label": "Languages",
+      "items": ["Python", "TypeScript", "Swift", "Rust", "SQL", "R"]
+    },
+    {
+      "label": "Web, iOS & Infra",
+      "items": [
+        "Next.js",
+        "React",
+        "SwiftUI",
+        "FastAPI",
+        "Fastify",
+        "Supabase",
+        "PostgreSQL",
+        "MongoDB",
+        "Docker",
+        "AWS",
+        "GCP"
+      ]
+    },
+    {
+      "label": "Automation & BI",
+      "items": [
+        "n8n",
+        "UiPath",
+        "Power Automate",
+        "ElevenLabs",
+        "HubSpot / Zoho / Airtable",
+        "Power BI",
+        "Tableau"
+      ]
+    }
+  ]
+}

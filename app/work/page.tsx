@@ -5,8 +5,8 @@ import { education, socials, toolbox, workExperience } from "@/lib/portfolio-dat
 import { assetPath } from "@/lib/utils"
 
 export const metadata: Metadata = {
-  title: "Previous Work — Hammad Anjum",
-  description: "Work experience, education, and resume of Hammad Anjum.",
+  title: "Previous Work - Hammad Anjum",
+  description: "Work history, degrees, and tools of Hammad Anjum.",
 }
 
 export default function WorkPage() {
@@ -14,7 +14,7 @@ export default function WorkPage() {
     <PageShell
       active="work"
       title="Previous work"
-      subtitle="Shipping AI features, production RAG pipelines, and operational automations across Sydney and Lahore."
+      subtitle="Where I've worked, what I studied, and the tools I use day to day."
     >
       <div className="mb-10 flex flex-wrap items-center gap-5 font-mono text-xs">
         <a
@@ -47,7 +47,7 @@ export default function WorkPage() {
 
           <ol className="divide-y divide-border/50">
             {workExperience.map((job) => (
-              <li key={`${job.role}-${job.company}`} className="py-6 first:pt-2 last:pb-2">
+              <li key={job.id || `${job.role}-${job.company}`} className="py-6 first:pt-2 last:pb-2">
                 <div className="space-y-3">
                   <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                     <h3 className="font-serif text-xl font-normal tracking-tight text-foreground">
@@ -91,7 +91,7 @@ export default function WorkPage() {
 
           <ol className="divide-y divide-border/50">
             {education.map((ed) => (
-              <li key={ed.school} className="py-5 first:pt-2 last:pb-2">
+              <li key={ed.id || ed.school} className="py-5 first:pt-2 last:pb-2">
                 <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                   <div>
                     <h3 className="font-serif text-lg font-normal text-foreground">{ed.degree}</h3>
@@ -112,7 +112,7 @@ export default function WorkPage() {
               id="stack-heading"
               className="font-mono text-xs uppercase tracking-widest text-primary/90"
             >
-              Toolbox
+              Tools
             </h2>
           </div>
 

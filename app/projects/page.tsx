@@ -4,8 +4,8 @@ import { FilterableCatalog } from "@/components/filterable-list"
 import { projects } from "@/lib/portfolio-data"
 
 export const metadata: Metadata = {
-  title: "Projects — Hammad Anjum",
-  description: "Personal builds, local AI tools, and hackathon sprints by Hammad Anjum.",
+  title: "Projects - Hammad Anjum",
+  description: "Personal apps, local AI tools, and hackathon builds by Hammad Anjum.",
 }
 
 const projectFilters = [
@@ -13,13 +13,13 @@ const projectFilters = [
     id: "personal",
     label: "personal projects",
     heading: "Personal Projects",
-    blurb: "Tools, apps, and systems I build for myself and other developers.",
+    blurb: "Apps and developer tools I built for myself and others.",
   },
   {
     id: "hackathon",
     label: "hackathon stuff",
     heading: "Hackathon Stuff",
-    blurb: "Weekend sprints shipped under tight clocks across healthcare, accessibility, and education.",
+    blurb: "Weekend builds shipped under a deadline.",
   },
 ]
 
@@ -28,7 +28,7 @@ export default function ProjectsPage() {
     <PageShell
       active="projects"
       title="My own projects"
-      subtitle="Everything from native macOS and iOS apps, local-first AI nodes, and full-stack products to weekend hackathon sprints."
+      subtitle="macOS and iOS apps, local AI tools, web apps, and weekend hackathon builds."
     >
       <FilterableCatalog entries={projects} filters={projectFilters} />
     </PageShell>
